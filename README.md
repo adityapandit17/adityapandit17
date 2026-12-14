@@ -3,7 +3,9 @@
 <p align="center">
   <b>Senior Lead Engineer</b> · <a href="https://contributors.rubyonrails.org/contributors/aditya-pandit/commits">Ruby on Rails contributor — #358 all-time, 19 commits</a><br/>
   Architecture &amp; System Design · Performance Optimization · Refactoring
-  Creator of the Tails framework ( rails written for typescript )
+
+  <br>
+  <b>Creator of the Tails framework ( rails written for typescript )</b>
 </p>
 
 <p align="center">
